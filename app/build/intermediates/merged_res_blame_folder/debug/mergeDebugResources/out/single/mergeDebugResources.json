@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-debug-31:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-main-33:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-debug-31:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-main-33:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.example.snakegame.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.snakegame.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-debug-31:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-main-33:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ashis\\.gradle\\daemon\\9.0-milestone-1\\com.example.snakegame.app-main-33:\\layout\\activity_main.xml"
+    }
+]
