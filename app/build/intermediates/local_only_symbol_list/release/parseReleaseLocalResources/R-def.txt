@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color food_color
+color game_background
+color purple_500
+color purple_700
+color snake_color
+color teal_200
+color teal_700
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id joystickView
+id restartButton
+id snakeGameView
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string game_over
+string score
+string tap_to_restart
+style Theme.SnakeGame
+xml backup_rules
+xml data_extraction_rules
